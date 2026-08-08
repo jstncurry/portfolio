@@ -32,13 +32,13 @@
         <header class="case-hero shell">
           <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Selected work</a>
           <div class="label-row case-labels" aria-label="Evidence types">
-            <span class="evidence-label label-demo">Fictional demo</span>
-            <span class="evidence-label label-test">Controlled test</span>
+            <span class="evidence-label label-demo">Fictional example</span>
+            <span class="evidence-label label-test">Tested prototype</span>
           </div>
           <p class="eyebrow">Case study 02</p>
           <h1>AI Operator Delivery System</h1>
           <p class="case-lede">
-            A diagnose-first method for choosing the smallest responsible system, proving recovery before release, and leaving the owner with a usable path after builder access is removed.
+            A step-by-step way to decide what should be automated, test what happens when it fails, and make sure the owner can still run it after the builder leaves.
           </p>
 
           <dl class="case-meta">
@@ -47,16 +47,16 @@
               <dd>Method designer, system architect, and acceptance lead</dd>
             </div>
             <div>
-              <dt>Build model</dt>
+              <dt>How I built it</dt>
               <dd>Hands-on design and testing with AI coding agents</dd>
             </div>
             <div>
-              <dt>Rehearsal stack</dt>
-              <dd>Node.js, signed fixtures, local isolation, versioned records</dd>
+              <dt>Tools used</dt>
+              <dd>Node.js, fictional test requests, local test environment, saved version history</dd>
             </div>
             <div>
-              <dt>Proof type</dt>
-              <dd>Synthetic local delivery-system proof</dd>
+              <dt>What was tested</dt>
+              <dd>Setup, failure, recovery, access removal, and owner handoff</dd>
             </div>
           </dl>
         </header>
@@ -64,12 +64,12 @@
         <section class="case-section shell" aria-labelledby="operator-boundary-title">
           <div class="boundary-panel">
             <div>
-              <p class="eyebrow">Evidence boundary</p>
+              <p class="eyebrow">What is real and what is not</p>
               <h2 id="operator-boundary-title">A delivery-system proof, not a customer case study.</h2>
             </div>
             <div>
-              <p>The workflow, company, requests, identities, access rules, metrics, and secrets were synthetic. The rehearsal ran locally, changed no external system, and incurred no vendor charge.</p>
-              <p class="boundary-result"><strong>No external customer result.</strong> The verified result is a controlled delivery loop against fictional fixtures.</p>
+              <p>The company, requests, users, access rules, measurements, and passwords were fictional. The test ran locally and changed no outside system.</p>
+              <p class="boundary-result"><strong>No customer result is being claimed.</strong> What passed was a complete local test of setup, failure, recovery, access removal, and owner handoff.</p>
             </div>
           </div>
         </section>
@@ -77,26 +77,26 @@
         <section class="case-section shell split-section" aria-labelledby="operator-problem-title">
           <div>
             <p class="eyebrow">Problem</p>
-            <h2 id="operator-problem-title">“Build an AI agent” is not a workflow requirement.</h2>
+            <h2 id="operator-problem-title">An AI agent is not always the right answer.</h2>
           </div>
           <div class="long-copy">
-            <p>The delivery risk begins before code. If the normal case, exception, owner, source of truth, approval point, and recovery path are unclear, automation can make a weak process harder to see and harder to reverse.</p>
-            <p>The method needed to force a useful decision before implementation, then carry that decision through access, release, monitoring, recovery, revocation, and handoff.</p>
+            <p>The decision starts before code. First, understand the normal work, what can go wrong, and who needs to run it.</p>
+            <p>Then choose the smallest useful solution, test failures, and make recovery and handoff clear.</p>
           </div>
         </section>
 
         <section class="case-section shell" aria-labelledby="assessment-title">
           <div class="section-heading compact">
             <p class="eyebrow">Assessment flow</p>
-            <h2 id="assessment-title">Diagnose before designing.</h2>
+            <h2 id="assessment-title">Choose the solution after understanding the work.</h2>
           </div>
           <ol class="decision-rail" aria-label="AI assessment phases">
-            <li><span>01</span><strong>Frame</strong><small>Business outcome and boundary</small></li>
-            <li><span>02</span><strong>Map</strong><small>Normal case and useful exception</small></li>
-            <li><span>03</span><strong>Simplify</strong><small>Delete, standardize, or keep human</small></li>
-            <li><span>04</span><strong>Validate</strong><small>Evidence, access, quality, risk</small></li>
-            <li><span>05</span><strong>Scope</strong><small>Owner, controls, proof, recovery</small></li>
-            <li><span>06</span><strong>Decide</strong><small>Build, Non-AI, No-build, revisit</small></li>
+            <li><span>01</span><strong>Define the result</strong><small>What people need</small></li>
+            <li><span>02</span><strong>Walk through the work</strong><small>Normal work and mistakes</small></li>
+            <li><span>03</span><strong>Simplify it</strong><small>Remove unnecessary steps</small></li>
+            <li><span>04</span><strong>Check data and risks</strong><small>Access, quality, and recovery</small></li>
+            <li><span>05</span><strong>Plan ownership and recovery</strong><small>Who can run it and restore it</small></li>
+            <li><span>06</span><strong>Decide what to build</strong><small>AI, fixed rules, or no build</small></li>
           </ol>
         </section>
 
@@ -104,11 +104,11 @@
           <div class="shell split-section">
             <div>
               <p class="eyebrow">Solution choice</p>
-              <h2 id="choice-title">The best AI decision was not to use a model.</h2>
+            <h2 id="choice-title">Fixed rules were the better choice.</h2>
             </div>
             <div class="long-copy">
-              <p>The fictional service-request workflow needed to decide whether fixed required fields were present and whether a request ID was a duplicate. Deterministic rules made the decision easier to inspect, test, support, and hand off.</p>
-              <p>A model and agent were rejected because they added uncertainty and operating cost without improving the fixed readiness decision. The system still applied AI-era delivery controls around the workflow.</p>
+              <p>The fictional request process only needed to check whether required fields were filled in and whether the request ID had appeared before. Fixed rules made that decision easier to understand, test, support, and hand off.</p>
+              <p>An AI model would have added uncertainty and cost without improving the answer, so I did not use one.</p>
             </div>
           </div>
         </section>
@@ -116,24 +116,24 @@
         <section class="case-section shell" aria-labelledby="architecture-title">
           <div class="section-heading">
             <p class="eyebrow">System diagram</p>
-            <h2 id="architecture-title">One isolated cell with a complete control loop.</h2>
-            <p>The public diagram abstracts the local rehearsal. It shows responsibility and recovery without exposing private runbooks or identifiers.</p>
+            <h2 id="architecture-title">A simple workflow with a clear recovery path.</h2>
+            <p>The public diagram shows the local test without exposing private instructions or identifiers.</p>
           </div>
           <figure class="system-figure" aria-labelledby="architecture-caption">
             <div class="architecture-zones">
               <section>
-                <p class="diagram-kicker">Input boundary</p>
-                <h3>Signed synthetic request</h3>
+                <p class="diagram-kicker">Fictional request</p>
+                <h3>Check access and required information</h3>
                 <ul>
-                  <li>Path confined to one cell</li>
-                  <li>Scoped builder or owner identity</li>
-                  <li>Retired signature denied</li>
+                  <li>Only the right people can enter</li>
+                  <li>Required information is present</li>
+                  <li>Former builder access is blocked</li>
                 </ul>
               </section>
               <div class="zone-arrow" aria-hidden="true">→</div>
               <section class="zone-core">
-                <p class="diagram-kicker">Workflow core</p>
-                <h3>Validate and classify</h3>
+                <p class="diagram-kicker">Check the request</p>
+                <h3>Mark ready, needs review, or duplicate</h3>
                 <ul>
                   <li>Required fields</li>
                   <li>Duplicate request ID</li>
@@ -142,16 +142,16 @@
               </section>
               <div class="zone-arrow" aria-hidden="true">→</div>
               <section>
-                <p class="diagram-kicker">Operating proof</p>
-                <h3>Logs, health, and fallback</h3>
+                <p class="diagram-kicker">Recovery information</p>
+                <h3>Record health and recovery information</h3>
                 <ul>
-                  <li>Release and backup state</li>
-                  <li>Failure and pause visibility</li>
+                  <li>Saved working backup</li>
+                  <li>Failure and pause status</li>
                   <li>Manual review path</li>
                 </ul>
               </section>
             </div>
-            <figcaption id="architecture-caption">The workflow is intentionally narrow. The delivery system around it proves access, release, recovery, and handoff behavior.</figcaption>
+            <figcaption id="architecture-caption">Fictional request → Check access and required information → Mark ready, needs review, or duplicate → Record health and recovery information.</figcaption>
           </figure>
         </section>
 
@@ -159,16 +159,16 @@
           <div class="shell">
             <div class="section-heading">
               <p class="eyebrow">Release and recovery</p>
-              <h2 id="recovery-title">The failure path was part of acceptance.</h2>
-              <p>A controlled bad release had to be detected, paused, rolled back, and reverified before the system could be called recovered.</p>
+              <h2 id="recovery-title">Test the failure path and restore the previous working version.</h2>
+              <p>A failed change had to be detected, paused, restored, and tested again.</p>
             </div>
-            <ol class="release-loop" aria-label="Release and rollback loop">
-              <li><span>1</span><strong>Back up</strong><small>Read back a verified recovery point</small></li>
-              <li><span>2</span><strong>Stage</strong><small>Activate the test-only release</small></li>
+            <ol class="release-loop" aria-label="Release and recovery loop">
+              <li><span>1</span><strong>Save a working backup</strong><small>Keep a recovery copy</small></li>
+              <li><span>2</span><strong>Test the change</strong><small>Activate the test-only change</small></li>
               <li><span>3</span><strong>Detect</strong><small>Smoke or health check fails</small></li>
               <li><span>4</span><strong>Pause</strong><small>Stop the failing workflow path</small></li>
-              <li><span>5</span><strong>Roll back</strong><small>Restore the known-good release and state</small></li>
-              <li><span>6</span><strong>Reverify</strong><small>Accepted cases and health both pass</small></li>
+              <li><span>5</span><strong>Restore the previous working version</strong><small>Return to the saved working version</small></li>
+              <li><span>6</span><strong>Test again</strong><small>Check normal work and health</small></li>
             </ol>
           </div>
         </section>
@@ -176,43 +176,56 @@
         <section class="case-section shell split-section" aria-labelledby="offboarding-title">
           <div>
             <p class="eyebrow">Offboarding</p>
-            <h2 id="offboarding-title">Access revocation had to preserve owner continuity.</h2>
+            <h2 id="offboarding-title">Remove the builder without breaking the owner's system.</h2>
           </div>
           <div>
             <ol class="handoff-list">
               <li><span>01</span><p>Verify the builder path works before removal.</p></li>
-              <li><span>02</span><p>Rotate the fake secret and revoke the builder identity.</p></li>
+              <li><span>02</span><p>Change the fictional password and remove the builder's access.</p></li>
               <li><span>03</span><p>Verify the former builder is denied.</p></li>
-              <li><span>04</span><p>Verify owner health and workflow behavior still pass.</p></li>
-              <li><span>05</span><p>Generate a checksummed handoff package and state what support ends.</p></li>
+              <li><span>04</span><p>Verify the owner could still use the system.</p></li>
+              <li><span>05</span><p>Record the handoff and state what support ends.</p></li>
             </ol>
+          </div>
+        </section>
+
+        <section class="case-section shell" aria-labelledby="tools-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Technical detail</p>
+            <h2 id="tools-title">Tools used</h2>
+          </div>
+          <div class="detail-grid">
+            <article><p><strong>Node.js:</strong> ran the fictional request workflow and tests.</p></article>
+            <article><p><strong>Local test environment:</strong> kept the rehearsal separate from real customer systems.</p></article>
+            <article><p><strong>Saved versions and backups:</strong> proved that a failed change could be reversed.</p></article>
+            <article><p><strong>Access rules:</strong> proved that builder access could be removed without blocking the owner.</p></article>
           </div>
         </section>
 
         <section class="case-section shell" aria-labelledby="operator-result-title">
           <div class="section-heading compact">
             <p class="eyebrow">Verified result</p>
-            <h2 id="operator-result-title">The full local control loop passed against synthetic fixtures.</h2>
+            <h2 id="operator-result-title">The full local test covered normal work, recovery, and handoff.</h2>
           </div>
           <div class="result-grid">
             <article>
               <strong>Normal + negative cases</strong>
-              <p>Complete, incomplete, duplicate, malformed, unauthorized, invalid-signature, and cross-cell behavior matched the specification.</p>
+              <p>Complete, incomplete, duplicate, malformed, and unauthorized requests matched the expected result.</p>
             </article>
             <article>
               <strong>Recovery proved</strong>
-              <p>Backup, readback, restore, controlled bad release detection, rollback, and accepted-state recovery were exercised.</p>
+              <p>Backup, restore, failed-change detection, and recovery were exercised.</p>
             </article>
             <article>
               <strong>Owner path survived</strong>
-              <p>The builder was denied after revocation while the fictional owner continued to pass health and workflow checks.</p>
+              <p>The builder was blocked after removal while the fictional owner could still use the system.</p>
             </article>
             <article>
               <strong>Secret scan</strong>
-              <p>The rehearsal's generated evidence index reported zero sensitive-value violations.</p>
+              <p>The local review found no sensitive values in the test record.</p>
             </article>
           </div>
-          <p class="limitation limitation-spaced"><strong>Limitation:</strong> Managed-cloud controls were not tested. The rehearsal does not prove provider IAM, cloud secrets, provider backups, billing transfer, data residency, uptime, alert delivery, or provider-native administration transfer.</p>
+          <p class="limitation limitation-spaced"><strong>Honest limitation:</strong> This local test did not prove cloud account access, backup ownership, billing transfer, and service uptime. It also did not prove data-location rules, alert delivery, or transfer of a live provider account.</p>
         </section>
 
         <nav class="case-pagination shell" aria-label="Case study navigation">
@@ -230,4 +243,3 @@
     </footer>
   </body>
 </html>
-
