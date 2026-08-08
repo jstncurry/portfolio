@@ -29,3 +29,18 @@ test('landing page presents the selected work and verified public routes', () =>
   readPublicFile('assets/favicon.svg');
 });
 
+test('sales operating system page keeps internal, fictional, and tested proof separate', () => {
+  const html = readPublicFile('case-studies/sales-operating-system.html');
+
+  assert.match(html, /Live internal/);
+  assert.match(html, /Fictional demo/);
+  assert.match(html, /Controlled test/);
+  assert.match(html, /current operating CRM/i);
+  assert.match(html, /archive/i);
+  assert.match(html, /human approval/i);
+  assert.match(html, /AI coding agents/i);
+  assert.match(html, /No external customer result/i);
+
+  readPublicFile('assets/images/sales-os-navigation.png');
+  readPublicFile('assets/images/bluebird-intake-workflow.png');
+});
