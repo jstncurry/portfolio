@@ -72,8 +72,8 @@ function validateHtml(rootDir, filePath, text, errors) {
   }
 
   if (displayPath.startsWith(`case-studies/`)) {
-    const hasBoundaryHeading = /Evidence boundary/i.test(text);
-    const hasNoExternalResult = /No external customer result|not a customer deployment/i.test(text);
+    const hasBoundaryHeading = /Evidence boundary|What is real and what is not/i.test(text);
+    const hasNoExternalResult = /No external customer result|No customer result is being claimed|not a customer deployment/i.test(text);
     if (!hasBoundaryHeading || !hasNoExternalResult) {
       errors.push(`${displayPath}: missing explicit evidence boundary`);
     }

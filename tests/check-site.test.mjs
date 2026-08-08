@@ -63,3 +63,22 @@ test('ignores validator source and test fixtures that contain banned-pattern exa
   assert.deepEqual(result.errors, []);
   assert.deepEqual(result.checkedFiles, ['index.html']);
 });
+
+test('accepts a plain-language case-study boundary', () => {
+  const root = mkdtempSync(join(tmpdir(), 'portfolio-check-boundary-'));
+  mkdirSync(join(root, 'case-studies'));
+  writeFileSync(
+    join(root, 'case-studies', 'example.html'),
+    validPage({
+      title: 'Example',
+      body: [
+        '<section><h2>What is real and what is not</h2>',
+        '<p>No customer result is being claimed.</p></section>',
+      ].join(''),
+    }),
+  );
+
+  const result = validateSite(root);
+
+  assert.deepEqual(result.errors, []);
+});
