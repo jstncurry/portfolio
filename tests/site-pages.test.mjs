@@ -74,3 +74,14 @@ test('Call Co-Pilot page limits its claims to the controlled prototype evidence'
 
   readPublicFile('assets/images/call-copilot.png');
 });
+
+test('repository includes the verified resume and local build instructions', () => {
+  readPublicFile('resume/justin-curry-ai-implementation-resume.pdf');
+
+  const readme = readPublicFile('README.md');
+  assert.match(readme, /npm run serve/);
+  assert.match(readme, /npm run check/);
+  assert.match(readme, /Publication gate/i);
+
+  readPublicFile('.nojekyll');
+});
