@@ -807,6 +807,201 @@ h3 {
   font-size: 1.08rem;
 }
 
+.decision-rail {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  border-block: 1px solid var(--line);
+  list-style: none;
+}
+
+.decision-rail li {
+  display: grid;
+  min-height: 210px;
+  align-content: space-between;
+  padding: 1.2rem;
+}
+
+.decision-rail li + li {
+  border-left: 1px solid var(--line);
+}
+
+.decision-rail span,
+.diagram-kicker {
+  color: var(--teal);
+  font-size: 0.7rem;
+  font-weight: 760;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.decision-rail strong {
+  display: block;
+  margin-top: auto;
+  font-size: 1.05rem;
+}
+
+.decision-rail small {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.system-figure {
+  margin: 0;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.architecture-zones {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.architecture-zones section {
+  min-height: 300px;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+}
+
+.architecture-zones .zone-core {
+  border-color: #78a7a0;
+  background: var(--surface-strong);
+}
+
+.architecture-zones h3 {
+  margin-top: 3rem;
+}
+
+.architecture-zones ul {
+  padding-left: 1.1rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.zone-arrow {
+  display: grid;
+  place-items: center;
+  color: var(--teal);
+  font-weight: 760;
+}
+
+.system-figure figcaption {
+  max-width: 800px;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.section-dark .section-heading > p:last-child {
+  color: #becbc8;
+}
+
+.release-loop {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.release-loop li {
+  min-height: 190px;
+  padding: 1rem;
+  border: 1px solid rgba(255, 253, 247, 0.2);
+  border-radius: 12px;
+}
+
+.release-loop span {
+  display: grid;
+  width: 1.8rem;
+  height: 1.8rem;
+  margin-bottom: 3.5rem;
+  place-items: center;
+  border: 1px solid #8ed0c8;
+  border-radius: 50%;
+  color: #8ed0c8;
+  font-size: 0.72rem;
+}
+
+.release-loop strong,
+.release-loop small {
+  display: block;
+}
+
+.release-loop small {
+  margin-top: 0.45rem;
+  color: #aebdb9;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.handoff-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.handoff-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.handoff-list span {
+  color: var(--teal);
+  font-size: 0.72rem;
+  font-weight: 760;
+}
+
+.handoff-list p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.result-grid article {
+  min-height: 210px;
+  padding: 1.4rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.result-grid strong {
+  display: block;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.result-grid p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.limitation-spaced {
+  margin-top: 1.2rem;
+}
+
 @media (max-width: 840px) {
   .hero,
   .contact-inner,
@@ -878,6 +1073,31 @@ h3 {
     bottom: -0.7rem;
     transform: translateX(50%);
   }
+
+  .decision-rail,
+  .release-loop {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .decision-rail li:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .decision-rail li:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+
+  .architecture-zones {
+    grid-template-columns: 1fr;
+  }
+
+  .architecture-zones section {
+    min-height: auto;
+  }
+
+  .zone-arrow {
+    transform: rotate(90deg);
+  }
 }
 
 @media (max-width: 660px) {
@@ -924,8 +1144,21 @@ h3 {
   .case-meta,
   .detail-grid,
   .control-grid,
-  .case-pagination {
+  .case-pagination,
+  .decision-rail,
+  .release-loop,
+  .result-grid {
     grid-template-columns: 1fr;
+  }
+
+  .decision-rail li + li,
+  .decision-rail li:nth-child(odd) {
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .decision-rail li:first-child {
+    border-top: 0;
   }
 
   .case-meta div:nth-child(even) {

@@ -44,3 +44,18 @@ test('sales operating system page keeps internal, fictional, and tested proof se
   readPublicFile('assets/images/sales-os-navigation.png');
   readPublicFile('assets/images/bluebird-intake-workflow.png');
 });
+
+test('AI operator page presents the controlled delivery rehearsal and its limits', () => {
+  const html = readPublicFile('case-studies/ai-operator-delivery-system.html');
+
+  assert.match(html, /Fictional demo/);
+  assert.match(html, /Controlled test/);
+  assert.match(html, /deterministic rules/i);
+  assert.match(html, /controlled bad release/i);
+  assert.match(html, /rollback/i);
+  assert.match(html, /access revocation/i);
+  assert.match(html, /owner continuity/i);
+  assert.match(html, /zero sensitive-value violations/i);
+  assert.match(html, /Managed-cloud controls were not tested/i);
+  assert.match(html, /No external customer result/i);
+});
