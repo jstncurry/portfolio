@@ -123,11 +123,11 @@ Implement:
 - 320px, tablet, and desktop responsive rules;
 - print and reduced-motion rules.
 
-- [ ] **Step 4: Run page and global checks**
+- [ ] **Step 4: Run page tests**
 
-Run: `npm test && npm run check`
+Run: `npm test`
 
-Expected: all tests and checks pass.
+Expected: all implemented-page tests pass. The full link validator remains reserved for Task 6, after every planned page and resume target exists.
 
 - [ ] **Step 5: Commit**
 
@@ -166,11 +166,11 @@ Copy the synthetic CRM navigation contact sheet and Bluebird workflow diagram in
 
 Cover Justin's role, the operating problem, system evolution, staged lead and call follow-through flow, migration controls, stack, verified internal and synthetic results, and limitations. The Bluebird diagram is supporting fictional intake proof, not a separate client project.
 
-- [ ] **Step 5: Run page and global checks**
+- [ ] **Step 5: Run page tests**
 
-Run: `npm test && npm run check`
+Run: `npm test`
 
-Expected: all tests and checks pass.
+Expected: all implemented-page tests pass.
 
 - [ ] **Step 6: Commit**
 
@@ -210,11 +210,11 @@ Use semantic HTML/CSS diagrams for:
 
 State that deterministic rules were deliberately chosen instead of an AI model for the fixed decision.
 
-- [ ] **Step 4: Run page and global checks**
+- [ ] **Step 4: Run page tests**
 
-Run: `npm test && npm run check`
+Run: `npm test`
 
-Expected: all tests and checks pass.
+Expected: all implemented-page tests pass.
 
 - [ ] **Step 5: Commit**
 
@@ -252,11 +252,11 @@ Start the provider-free local demo, open it in the Codex browser, confirm no pri
 
 Cover separate audio channels, completed-speech evidence extraction, private guidance surfaces, question and route guidance, proposal gates, deletion of temporary audio segments, the three sanitized model replays, recorded cost, Mac MVP verification, and the undeployed prototype boundary.
 
-- [ ] **Step 5: Run page and global checks**
+- [ ] **Step 5: Run page tests**
 
-Run: `npm test && npm run check`
+Run: `npm test`
 
-Expected: all tests and checks pass.
+Expected: all implemented-page tests pass.
 
 - [ ] **Step 6: Commit**
 

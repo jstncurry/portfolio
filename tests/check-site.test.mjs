@@ -50,3 +50,16 @@ test('accepts a small valid site with local assets', () => {
   assert.equal(result.checkedFiles.length, 3);
 });
 
+test('ignores validator source and test fixtures that contain banned-pattern examples', () => {
+  const root = mkdtempSync(join(tmpdir(), 'portfolio-check-tooling-'));
+  mkdirSync(join(root, 'scripts'));
+  mkdirSync(join(root, 'tests'));
+  writeFileSync(join(root, 'index.html'), validPage());
+  writeFileSync(join(root, 'scripts', 'check-site.mjs'), "const pattern = '/Users/';");
+  writeFileSync(join(root, 'tests', 'check-site.test.mjs'), "const pattern = 'service_role';");
+
+  const result = validateSite(root);
+
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(result.checkedFiles, ['index.html']);
+});

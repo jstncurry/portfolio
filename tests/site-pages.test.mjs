@@ -1,0 +1,31 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import test from 'node:test';
+
+const root = new URL('..', import.meta.url).pathname;
+
+function readPublicFile(path) {
+  const absolutePath = join(root, path);
+  assert.ok(existsSync(absolutePath), `${path} should exist`);
+  return readFileSync(absolutePath, 'utf8');
+}
+
+test('landing page presents the selected work and verified public routes', () => {
+  const html = readPublicFile('index.html');
+
+  assert.match(html, /AI systems built around real work/i);
+  assert.match(html, /case-studies\/sales-operating-system\.html/);
+  assert.match(html, /case-studies\/ai-operator-delivery-system\.html/);
+  assert.match(html, /case-studies\/call-copilot\.html/);
+  assert.match(html, /resume\/justin-curry-ai-implementation-resume\.pdf/);
+  assert.match(html, /https:\/\/www\.linkedin\.com\/in\/thejustincurry\//);
+  assert.match(html, /https:\/\/github\.com\/jstncurry/);
+  assert.match(html, /mailto:jstncurry@gmail\.com/);
+  assert.match(html, /No client outcomes claimed/i);
+  assert.doesNotMatch(html, /\+1\s*816|\+420\s*734/);
+
+  readPublicFile('assets/css/styles.css');
+  readPublicFile('assets/favicon.svg');
+});
+

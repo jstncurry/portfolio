@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { dirname, extname, join, relative, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-const excludedDirectories = new Set(['.git', '.private-review', 'node_modules', 'superpowers']);
+const excludedDirectories = new Set(['.git', '.private-review', 'node_modules', 'scripts', 'superpowers', 'tests']);
 const textExtensions = new Set(['.css', '.html', '.js', '.json', '.md', '.mjs', '.svg', '.txt', '.xml']);
 const publicEmailAllowlist = new Set(['jstncurry@gmail.com']);
 
@@ -124,4 +124,3 @@ if (isCli) {
     process.stdout.write(`Checked ${result.checkedFiles.length} public files with no validator errors.\n`);
   }
 }
-
