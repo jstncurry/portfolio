@@ -24,6 +24,6 @@ Open `http://localhost:4173/` after starting the local server. The site has no r
 
 ## Publication gate
 
-This repository is local and has no remote. Do not make it public, enable GitHub Pages, change DNS, or add analytics without Justin's explicit approval for that exact action.
+At the V1 review checkpoint, this repository is local and has no remote. Publication requires Justin's explicit approval. Do not enable GitHub Pages, change DNS, or add analytics without approval for that exact action.
 
 The proposed publication route is a public `jstncurry/portfolio` repository with GitHub Pages at `https://jstncurry.github.io/portfolio/`. V1 proposes no custom domain.

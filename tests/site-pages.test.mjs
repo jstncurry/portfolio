@@ -25,7 +25,11 @@ test('landing page presents the selected work and verified public routes', () =>
   assert.match(html, /No client outcomes claimed/i);
   assert.doesNotMatch(html, /\+1\s*816|\+420\s*734/);
 
-  readPublicFile('assets/css/styles.css');
+  const styles = readPublicFile('assets/css/styles.css');
+  assert.match(styles, /a\[href\$="#approach"\]/);
+  assert.match(styles, /a\[href\$="justin-curry-ai-implementation-resume\.pdf"\]/);
+  assert.match(styles, /\.media-section\s*\{[^}]*margin-inline:\s*0;/s);
+  assert.match(styles, /\.section-dark \.media-section figcaption\s*\{/);
   readPublicFile('assets/favicon.svg');
 });
 
@@ -71,8 +75,11 @@ test('Call Co-Pilot page limits its claims to the controlled prototype evidence'
   assert.match(html, /211 tests/i);
   assert.match(html, /not a customer deployment/i);
   assert.match(html, /Evidence boundary/i);
+  assert.match(html, /Pre-call setup state/i);
+  assert.doesNotMatch(html, /Provider-free setup state/i);
 
-  readPublicFile('assets/images/call-copilot.png');
+  const screenshot = readFileSync(join(root, 'assets/images/call-copilot.png'));
+  assert.equal(screenshot.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
 });
 
 test('repository includes the verified resume and local build instructions', () => {

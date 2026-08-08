@@ -687,6 +687,7 @@ h3 {
 
 .media-section {
   margin-block: clamp(2rem, 5vw, 4rem);
+  margin-inline: 0;
 }
 
 .media-section-inline {
@@ -717,6 +718,10 @@ h3 {
   margin-top: 1rem;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.section-dark .media-section figcaption {
+  color: #becbc8;
 }
 
 .detail-grid,
@@ -1110,8 +1115,8 @@ h3 {
   }
 
   .wordmark > span:last-child,
-  .primary-nav a[href="#approach"],
-  .primary-nav a[href="resume/justin-curry-ai-implementation-resume.pdf"] {
+  .primary-nav a[href$="#approach"],
+  .primary-nav a[href$="justin-curry-ai-implementation-resume.pdf"] {
     display: none;
   }
 
