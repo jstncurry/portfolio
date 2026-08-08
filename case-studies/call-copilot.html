@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A controlled-test case study of Justin Curry's evidence-grounded Call Co-Pilot prototype.">
+    <meta name="theme-color" content="#f5f1e8">
+    <title>Call Co-Pilot | Justin Curry</title>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="../index.html" aria-label="Justin Curry home">
+          <span class="wordmark-mark" aria-hidden="true">JC</span>
+          <span>Justin Curry</span>
+        </a>
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="../index.html#work">Work</a>
+          <a href="../index.html#approach">Approach</a>
+          <a href="../resume/justin-curry-ai-implementation-resume.pdf">Resume</a>
+          <a class="nav-contact" href="mailto:jstncurry@gmail.com">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <article>
+        <header class="case-hero shell">
+          <a class="back-link" href="../index.html#work"><span aria-hidden="true">←</span> Selected work</a>
+          <div class="label-row case-labels" aria-label="Evidence types">
+            <span class="evidence-label label-test">Controlled test</span>
+          </div>
+          <p class="eyebrow">Case study 03</p>
+          <h1>Call Co-Pilot</h1>
+          <p class="case-lede">
+            A local call-assistance prototype that turns bounded transcript excerpts into private, phase-aware guidance while keeping facts tied to exact source language.
+          </p>
+
+          <dl class="case-meta">
+            <div>
+              <dt>My role</dt>
+              <dd>Product designer, system architect, and acceptance lead</dd>
+            </div>
+            <div>
+              <dt>Build model</dt>
+              <dd>Hands-on design and testing with AI coding agents</dd>
+            </div>
+            <div>
+              <dt>Prototype stack</dt>
+              <dd>TypeScript, React, Swift, OpenAI, OpenRouter</dd>
+            </div>
+            <div>
+              <dt>Proof type</dt>
+              <dd>Sanitized replay and synthetic local audio tests</dd>
+            </div>
+          </dl>
+        </header>
+
+        <section class="case-section shell" aria-labelledby="copilot-boundary-title">
+          <div class="boundary-panel">
+            <div>
+              <p class="eyebrow">Evidence boundary</p>
+              <h2 id="copilot-boundary-title">A controlled prototype, not a customer deployment.</h2>
+            </div>
+            <div>
+              <p>The proof used a 36-turn sanitized fixture, synthetic call audio, and fictional practice scenarios. No real prospect or client transcript appears here.</p>
+              <p class="boundary-result"><strong>No adoption or business outcome claimed.</strong> The verified result is repeatable evidence retention, routing, guidance, export, and local application behavior.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section shell split-section" aria-labelledby="copilot-problem-title">
+          <div>
+            <p class="eyebrow">Problem</p>
+            <h2 id="copilot-problem-title">Live guidance is only useful when it knows what is established.</h2>
+          </div>
+          <div class="long-copy">
+            <p>Discovery calls move quickly. The operator needs the next useful question, the gaps worth returning to, and a clear route decision without reading a second full transcript.</p>
+            <p>The harder requirement is trust. A model-generated summary can sound certain while drifting beyond what the participant actually said. The prototype had to separate exact evidence, interpreted state, and private coaching.</p>
+          </div>
+        </section>
+
+        <section class="case-section shell" aria-labelledby="copilot-system-title">
+          <div class="section-heading">
+            <p class="eyebrow">System diagram</p>
+            <h2 id="copilot-system-title">Bound the input, retain evidence, then guide.</h2>
+            <p>The system treats guidance as a downstream consumer of evidence-backed state, not as the source of truth.</p>
+          </div>
+          <figure class="system-figure" aria-labelledby="copilot-system-caption">
+            <div class="architecture-zones">
+              <section>
+                <p class="diagram-kicker">Capture boundary</p>
+                <h3>Mic and system audio</h3>
+                <ul>
+                  <li>Short temporary segments</li>
+                  <li>Bounded transcript excerpts</li>
+                  <li>No continuous raw recording</li>
+                </ul>
+              </section>
+              <div class="zone-arrow" aria-hidden="true">→</div>
+              <section class="zone-core">
+                <p class="diagram-kicker">Evidence core</p>
+                <h3>State with source excerpts</h3>
+                <ul>
+                  <li>Five discovery phases</li>
+                  <li>Exact-excerpt-backed evidence</li>
+                  <li>Gaps remain explicit</li>
+                </ul>
+              </section>
+              <div class="zone-arrow" aria-hidden="true">→</div>
+              <section>
+                <p class="diagram-kicker">Private guidance</p>
+                <h3>Coach and route</h3>
+                <ul>
+                  <li>Say next and return to</li>
+                  <li>Recap and route readiness</li>
+                  <li>Evidence-safe export</li>
+                </ul>
+              </section>
+            </div>
+            <figcaption id="copilot-system-caption">Operator overrides can steer guidance, but they do not become evidence unless supported by a retained excerpt.</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section section-dark" aria-labelledby="copilot-interface-title">
+          <div class="shell">
+            <div class="section-heading">
+              <p class="eyebrow">Local interface</p>
+              <h2 id="copilot-interface-title">Guidance and captured evidence stay visibly separate.</h2>
+              <p>This sanitized screenshot shows a fictional practice scenario before the call begins. Empty evidence fields are displayed as gaps instead of being filled by assumption.</p>
+            </div>
+            <figure class="media-section media-section-inline">
+              <div class="media-frame">
+                <img src="../assets/images/call-copilot.png" alt="Sanitized Call Co-Pilot practice screen showing private guidance beside empty evidence-backed note fields">
+              </div>
+              <figcaption>Provider-free setup state using a synthetic participant and fictional company scenario. No real call or customer record is shown.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="case-section shell" aria-labelledby="copilot-test-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Controlled test</p>
+            <h2 id="copilot-test-title">The same sanitized call was evaluated three times.</h2>
+          </div>
+          <div class="result-grid">
+            <article>
+              <strong>36-turn sanitized fixture</strong>
+              <p>The replay represented a full discovery call without using a real prospect or client transcript.</p>
+            </article>
+            <article>
+              <strong>Three independent model runs</strong>
+              <p>All three reached the expected route, readiness, outline, and gating result.</p>
+            </article>
+            <article>
+              <strong>Zero unsupported retained claims</strong>
+              <p>Across the critical and noncritical retained facts reviewed in the acceptance report, none lacked source support.</p>
+            </article>
+            <article>
+              <strong>108 provider calls</strong>
+              <p>The full replay set cost $1.364637. That is test cost, not production operating cost.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="case-section section-tinted" aria-labelledby="copilot-mac-title">
+          <div class="shell split-section">
+            <div>
+              <p class="eyebrow">Mac prototype acceptance</p>
+              <h2 id="copilot-mac-title">Synthetic system audio reached evidence-safe export.</h2>
+            </div>
+            <div class="long-copy">
+              <p>The recorded Mac MVP check accepted synthetic system audio, transcribed it, retained two exact-excerpt-backed evidence events, updated the route, and produced an export without a transcript array.</p>
+              <p>The same acceptance package recorded formatting, lint, TypeScript, Swift, app-bundle, signature, and test verification across 28 files and 211 tests.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section shell split-section" aria-labelledby="copilot-controls-title">
+          <div>
+            <p class="eyebrow">Privacy and controls</p>
+            <h2 id="copilot-controls-title">Keep only what the workflow needs.</h2>
+          </div>
+          <div>
+            <ol class="handoff-list">
+              <li><span>01</span><p>Temporary WAV segments are deleted after transcription.</p></li>
+              <li><span>02</span><p>The application does not persist a continuous raw call recording.</p></li>
+              <li><span>03</span><p>Evidence stores bounded source excerpts, not a full transcript export.</p></li>
+              <li><span>04</span><p>Guidance, route choices, and operator overrides remain separate from source evidence.</p></li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="case-section shell" aria-labelledby="copilot-limit-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">Honest limitation</p>
+            <h2 id="copilot-limit-title">The proof is local and pre-deployment.</h2>
+          </div>
+          <p class="limitation"><strong>Limitation:</strong> This is not a customer deployment and does not establish real-call adoption, sales impact, reliability at production volume, or privacy compliance in a customer environment. The 211-test count belongs to the recorded July Mac MVP acceptance package; later interface work has not been represented as part of that count.</p>
+        </section>
+
+        <nav class="case-pagination shell" aria-label="Case study navigation">
+          <a href="ai-operator-delivery-system.html"><span>Previous case study</span><strong>← AI Operator Delivery System</strong></a>
+          <a href="../index.html#work"><span>Return to</span><strong>Selected work →</strong></a>
+        </nav>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Justin Curry · AI Implementation &amp; Automation</p>
+        <p><a href="mailto:jstncurry@gmail.com">jstncurry@gmail.com</a></p>
+      </div>
+    </footer>
+  </body>
+</html>

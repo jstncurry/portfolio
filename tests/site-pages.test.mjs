@@ -59,3 +59,18 @@ test('AI operator page presents the controlled delivery rehearsal and its limits
   assert.match(html, /Managed-cloud controls were not tested/i);
   assert.match(html, /No external customer result/i);
 });
+
+test('Call Co-Pilot page limits its claims to the controlled prototype evidence', () => {
+  const html = readPublicFile('case-studies/call-copilot.html');
+
+  assert.match(html, /Controlled test/);
+  assert.match(html, /36-turn sanitized fixture/i);
+  assert.match(html, /three independent model runs/i);
+  assert.match(html, /zero unsupported retained claims/i);
+  assert.match(html, /exact-excerpt-backed evidence/i);
+  assert.match(html, /211 tests/i);
+  assert.match(html, /not a customer deployment/i);
+  assert.match(html, /Evidence boundary/i);
+
+  readPublicFile('assets/images/call-copilot.png');
+});
