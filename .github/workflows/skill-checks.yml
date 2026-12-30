@@ -1,0 +1,51 @@
+name: Skill checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  skill-checks:
+    name: Verify blind skill evidence
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch both Git snapshots
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check changed packages and saved results
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -euo pipefail
+          git rev-parse --verify "${BASE}^{commit}" >/dev/null
+          tool=$(mktemp -d "$RUNNER_TEMP/skill-checks.XXXXXXXX")
+          # Check the proposed files against the reviewed release even on first install.
+          for name in skill_gate.py blind_pairs.py; do
+            file=".github/scripts/$name"
+            test -f "$file" && test ! -L "$file" || exit 1
+            git show "$GITHUB_SHA:$file" > "$tool/$name"
+          done
+          (
+            cd "$tool"
+            sha256sum -c - <<'PINS'
+          5f3fac0c627b66d75a7d4525a9d6a30f3585609e74621ac78d1e6a052b765817  skill_gate.py
+          e91eda953937a35dd6ccb99b93dd755e97b40fc935250539ead327181540792f  blind_pairs.py
+          PINS
+          )
+          # Once installed, the previous release judges changes to its own code.
+          if git cat-file -e "$BASE:.github/scripts/skill_gate.py" 2>/dev/null; then
+            for name in skill_gate.py blind_pairs.py; do
+              git show "$BASE:.github/scripts/$name" > "$tool/$name"
+              test -s "$tool/$name"
+            done
+          fi
+          python3 -I -B "$tool/skill_gate.py" check --base "$BASE" --head "$GITHUB_SHA"
